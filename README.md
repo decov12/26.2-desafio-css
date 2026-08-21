@@ -3,7 +3,7 @@
 NOME DOS INTEGRANTES:
 
 - André Tostes
-- Link do GitHub Pages: COLOQUE O LINK AQUI 
+- Link do GitHub Pages: https://decov12.github.io/26.2-desafio-css/
 
 ## Desafio CSS
 
